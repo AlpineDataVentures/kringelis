@@ -203,6 +203,12 @@ Mögliche spätere Erweiterung: **/referenzen** als eigene Galerieseite, wenn di
 - Ergebnis als **SVG** (Vektor), dazu Varianten für hellen und dunklen Hintergrund, ein quadratisches Icon (Favicon, App-Icon, Social Media) und eine einfarbige Version (Stempel, Fahrzeug, Druck).
 - Die Freigabe erfolgt durch Manuel.
 - Entwürfe liegen in [logo-entwuerfe/](logo-entwuerfe/). **Favorit (24.11.2026): Variante A „Ellipse“** mit dunkelroter Ellipse, flachem Pinsel, Schriftzug „Kringelis“ und dem Zusatz „Malermeister · München“. Die Varianten B und C bleiben erhalten, bis Manuel entschieden hat.
+- **Stand 03.12.2026:** In Header und Footer steht die **Bildmarke des ursprünglichen Logos** (Ellipse, Pinsel, Palette aus `logo-alt.png`, transparenter Hintergrund) mit dem Schriftzug „Kringelis“ und „Malermeister · München“ daneben (echter Text in Fraunces/Source Sans 3, passt sich dem Dunkelmodus an). Zwei Varianten über `variant` in [Logo.astro](../src/layouts/components/Logo.astro):
+  - `name` (Standard, gewählt am 03.12.2026): Ellipse mit dem alten Schriftzug „Manuel Kringelis“ (`src/assets/images/logo-kringelis-name.png`)
+  - `mark`: Ellipse ohne Schrift (`src/assets/images/logo-kringelis-bildmarke.png`), Grundlage für das Favicon
+  - Auf Handys (unter 640 px) entfällt die Zeile „Malermeister · München“, damit Logo, Anruf-Knopf und Menü in eine Zeile passen.
+  - Die Open-Graph-Entwürfe in [og-entwuerfe/](og-entwuerfe/) zeigen das ursprüngliche Logo mit Namen.
+  - **Favicon** aus der Bildmarke ohne Schrift: `public/favicon.ico` (16/32/48 px), `favicon-48.png`, `favicon-192.png` und `apple-touch-icon.png` (180 px, cremefarbener Hintergrund). Das alte `favicon.svg` (Variante A) ist entfernt.
 
 ### Bildmaterial: Auswahl und Aufbereitung
 

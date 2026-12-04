@@ -46,8 +46,10 @@ const ogImageURL = new URL(image ?? config.metadata.meta_image, assetBaseURL).hr
 <html lang="de">
   <head>
     <!-- favicon -->
-    <link rel="icon" href={config.site.favicon} type="image/svg+xml" />
+    <!-- from the original picture mark (src/assets/images/logo-kringelis-bildmarke.png) -->
+    <link rel="icon" href={config.site.favicon} sizes="16x16 32x32 48x48" />
     <link rel="icon" href="/favicon-48.png" type="image/png" sizes="48x48" />
+    <link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <!-- apply dark mode before first paint (no flash); preference is only kept in localStorage, no cookies -->
     <script is:inline set:html={THEME_INIT_SCRIPT} />
