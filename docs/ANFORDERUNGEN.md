@@ -119,7 +119,7 @@ Mögliche spätere Erweiterung: **/referenzen** als eigene Galerieseite, wenn di
 - Kein Untermenü (Dropdown) mehr. Die Leistungen stehen als Kacheln im Abschnitt `#leistungen`.
 - Footer: Kontaktdaten, Einsatzgebiet, Impressum, Datenschutz.
 - Die bisherige [src/config/menu.json](../src/config/menu.json) (Dropdown mit Unterseiten pro Leistung) wird entsprechend umgebaut.
-- „Widerrufsbelehrung“ im Footer nur behalten, wenn sie gebraucht wird (siehe Abschnitt 9). Sie wird nicht auf der Webseite benötigt, sondern bei Verträgen, die beim Kunden vor Ort geschlossen werden.
+- Keine „Widerrufsbelehrung“ im Footer (entschieden am 04.12.2026, siehe Abschnitt 9).
 
 ### Startseite: Reihenfolge der Abschnitte
 
@@ -205,10 +205,10 @@ Mögliche spätere Erweiterung: **/referenzen** als eigene Galerieseite, wenn di
 - Entwürfe liegen in [logo-entwuerfe/](logo-entwuerfe/). **Favorit (24.11.2026): Variante A „Ellipse“** mit dunkelroter Ellipse, flachem Pinsel, Schriftzug „Kringelis“ und dem Zusatz „Malermeister · München“. Die Varianten B und C bleiben erhalten, bis Manuel entschieden hat.
 - **Stand 03.12.2026:** In Header und Footer steht die **Bildmarke des ursprünglichen Logos** (Ellipse, Pinsel, Palette aus `logo-alt.png`, transparenter Hintergrund) mit dem Schriftzug „Kringelis“ und „Malermeister · München“ daneben (echter Text in Fraunces/Source Sans 3, passt sich dem Dunkelmodus an). Zwei Varianten über `variant` in [Logo.astro](../src/layouts/components/Logo.astro):
   - `name` (Standard, gewählt am 03.12.2026): Ellipse mit dem alten Schriftzug „Manuel Kringelis“ (`src/assets/images/logo-kringelis-name.png`)
-  - `mark`: Ellipse ohne Schrift (`src/assets/images/logo-kringelis-bildmarke.png`), Grundlage für das Favicon
+  - `mark`: Ellipse ohne Schrift (`src/assets/images/logo-kringelis-bildmarke.png`)
   - Auf Handys (unter 640 px) entfällt die Zeile „Malermeister · München“, damit Logo, Anruf-Knopf und Menü in eine Zeile passen.
   - Die Open-Graph-Entwürfe in [og-entwuerfe/](og-entwuerfe/) zeigen das ursprüngliche Logo mit Namen.
-  - **Favicon** aus der Bildmarke ohne Schrift: `public/favicon.ico` (16/32/48 px), `favicon-48.png`, `favicon-192.png` und `apple-touch-icon.png` (180 px, cremefarbener Hintergrund). Das alte `favicon.svg` (Variante A) ist entfernt.
+  - **Favicon** (Stand 04.12.2026): nur die **Malerpalette** aus der Bildmarke, freigestellt, in der Höhe gestreckt (runder) und formatfüllend, mit transparentem Hintergrund: `public/favicon.ico` (16/32/48 px), `favicon-48.png`, `favicon-192.png`; `apple-touch-icon.png` (180 px) zeigt die Palette auf dem Ellipsen-Rot. Das alte `favicon.svg` (Variante A) ist entfernt.
 
 ### Bildmaterial: Auswahl und Aufbereitung
 
@@ -303,7 +303,7 @@ Mögliche spätere Erweiterung: **/referenzen** als eigene Galerieseite, wenn di
   - Für Stockbilder Lizenzen dokumentieren
 - **Kundenstimmen:** nur echte Zitate mit Einwilligung, Angabe wie „Familie M., Schwabing“
 - **Barrierefreiheit:** Kleinstunternehmen sind von der Pflicht nach dem BFSG ausgenommen. Trotzdem orientieren wir uns an **WCAG 2.2 AA** (Kontrast, Tastaturbedienung, Alt-Texte, Fokuszustände, saubere Überschriftenstruktur, `lang="de"`). Das hilft auch der älteren Zielgruppe und der SEO.
-- **Widerrufsbelehrung:** Wird ein Vertrag mit Verbrauchern bei ihnen zu Hause geschlossen, besteht ein Widerrufsrecht. Die Belehrung gehört dann ins Angebot bzw. in den Vertrag, nicht zwingend auf die Webseite. Mit dem Kunden klären, ob die Seite im Footer bleibt.
+- **Widerrufsbelehrung:** Wird ein Vertrag mit Verbrauchern bei ihnen zu Hause geschlossen, besteht ein Widerrufsrecht. Die Belehrung gehört dann ins Angebot bzw. in den Vertrag (Papier vor Ort, PDF-Anhang bei Angeboten per E-Mail). **Entscheidung 04.12.2026:** keine Widerrufsbelehrung auf der Webseite, weil dort keine Verträge geschlossen werden. Eine Webseite zählt zudem nicht als dauerhafter Datenträger, und eine öffentliche Belehrung wäre nur zusätzliche Abmahnfläche. Neu prüfen, falls Aufträge künftig direkt online gebucht werden können (dann Belehrung und Widerrufs-Schaltfläche nötig). Die Vorlagen für den Betrieb liegen in [widerruf/](widerruf/).
 
 ## 10. Lokale SEO
 
@@ -356,7 +356,8 @@ Mögliche spätere Erweiterung: **/referenzen** als eigene Galerieseite, wenn di
 - [ ] Wohin gehen Formularanfragen (E-Mail-Adresse)? In Netlify unter „Forms → Notifications“ einrichten.
 - [ ] **AVV-Kette klären:** Verantwortlicher ist Manuel Kringelis. Wer betreibt das Netlify-Konto? Falls Alpine Data: AVV zwischen Manuel und Alpine Data mit Netlify als Unterauftragsverarbeiter. Außerdem prüfen, ob Netlify unter dem EU-U.S. Data Privacy Framework zertifiziert ist (Datenschutzerklärung, Abschnitt 2).
 - [ ] Freigabe aller Texte durch Manuel (Startseite: `src/content/homepage/-index.md`, Schimmel-Seite, Datenschutz)
-- [ ] Widerrufsbelehrung: Seite ist leer und auf `draft: true` gesetzt. Wird sie gebraucht (siehe Abschnitt 9)?
+- [x] Widerrufsbelehrung auf der Webseite: nicht nötig, Seite entfernt (04.12.2026, siehe Abschnitt 9)
+- [ ] Widerrufsunterlagen für den Betrieb (Belehrung, Formular, Zustimmung zum vorzeitigen Beginn) nach Review vom 04.12.2026 überarbeiten und von Manuel bzw. der Handwerkskammer prüfen lassen
 
 ## 13. Umsetzungsstand
 
