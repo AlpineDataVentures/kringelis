@@ -21,7 +21,7 @@ trust:
   - title: "Zertifiziert"
     text: "Fachgerechte Schimmelbekämpfung mit Zertifikat"
   - title: "München & Umland"
-    text: "von Schwabing bis in den Speckgürtel"
+    text: "von Schwabing bis ins Münchener Umland"
 
 services:
   eyebrow: "Leistungen"
@@ -41,7 +41,7 @@ services:
     - title: "Stuck & Profile"
       image: "/images/projekte/stuck/stuckrosette-deckenprofil.jpg"
       image_alt: "Weiße Stuckrosette und Deckenprofil an einer Zimmerdecke"
-      text: "Deckenprofile, Rosetten und Zierleisten – neu angebracht oder im Altbau ausgebessert und restauriert, damit Alt und Neu zusammenpassen."
+      text: "Deckenprofile, Rosetten und Zierleisten – neu angebracht oder im Altbau ausgebessert, damit Alt und Neu zusammenpassen."
       detail: "Profile angleichen, Fehlstellen ergänzen, Übergänge sauber ausbilden."
     - title: "Tapezierarbeiten"
       image: "/images/projekte/tapete/wandbild-bergsee.jpg"
@@ -56,8 +56,8 @@ services:
     - title: "Altbausanierung & Renovierung"
       image: "/images/projekte/stuck/deckenoval-tuerkis-stuckrahmen.jpg"
       image_alt: "Türkis gestaltetes Deckenoval mit Stuckrahmen und Kronleuchter"
-      text: "Von der einzelnen Wand bis zur kompletten Wohnung – gern auch, während Sie im Urlaub sind. Büros streichen wir auf Wunsch am Wochenende."
-      detail: "Mit Partnerbetrieben für Trockenbau, Schreiner- und Elektroarbeiten."
+      text: "Von der einzelnen Wand bis zur kompletten Wohnung – gern auch, während Sie im Urlaub sind."
+      detail: "Mit Partnerbetrieben für Trockenbau, Schreiner-, Sanitär- Heizungs- und Elektroarbeiten."
   highlight:
     eyebrow: "Zertifiziert"
     title: "Schimmelbekämpfung"
@@ -106,7 +106,7 @@ about:
   eyebrow: "Über uns"
   title: "Ein kleines Team mit großem Anspruch"
   content: |
-    Hinter dem Malerbetrieb Kringelis stehen zwei Menschen, die ihr Handwerk lieben: **Manuel Kringelis**, Maler- und Lackierermeister und Inhaber, und **Sascha**, den Manuel selbst ausgebildet hat und der heute als Geselle fest zum Team gehört.
+    Hinter dem Malerbetrieb Kringelis stehen zwei Menschen, die ihr Handwerk lieben: **Manuel Kringelis**, Maler- und Lackierermeister und Inhaber, und **Sascha**, der seit über 10 Jahren als Geselle fest zum Team gehört.
 
     Bei uns gibt es keine wechselnden Subunternehmer. Wer bei Ihnen das Angebot macht, steht auch mit dem Pinsel in Ihrer Wohnung. Die meisten unserer Aufträge kommen über Empfehlungen – darauf sind wir stolz, und daran messen wir uns jeden Tag.
   values:
@@ -135,7 +135,7 @@ about:
       text: "Gründung des eigenen Betriebs in Schwabing"
     - year: "Heute"
       text: "Zweierteam mit Manuel und Sascha, Zertifikat für Schimmelbekämpfung"
-  partners: "Für Arbeiten über das Malerhandwerk hinaus arbeiten wir mit eingespielten Partnerbetrieben für Trockenbau und Schreinerarbeiten sowie Elektro zusammen – so bekommen Sie alles aus einer Hand."
+  partners: "Für Arbeiten über das Malerhandwerk hinaus arbeiten wir mit eingespielten Partnerbetrieben für Trockenbau und Schreinerarbeiten sowie Elektro, Sanität oder Heizungstechnik  zusammen – so bekommen Sie alles aus einer Hand."
 
 process:
   eyebrow: "Ablauf"
@@ -164,5 +164,5 @@ contact:
   eyebrow: "Kontakt"
   title: "Wir freuen uns auf Ihre Anfrage"
   intro: "Am schnellsten erreichen Sie uns telefonisch. Gern können Sie uns auch eine Nachricht schreiben – wir melden uns zeitnah bei Ihnen."
-  service_area: "Wir arbeiten in ganz München – mit Schwerpunkt Schwabing – und im Umland bis in den Speckgürtel."
+  service_area: "Wir arbeiten in ganz München und Umgebung."
 ---

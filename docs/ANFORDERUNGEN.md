@@ -15,7 +15,7 @@
 ## 1. Ausgangslage
 
 - Zwei-Personen-Betrieb: **Manuel Kringelis** (Maler- und Lackierermeister, Inhaber, Betrieb gegründet 10/2012) und **Sascha** (bei Manuel ausgebildet, inzwischen Geselle).
-- Die meisten Aufträge kommen über **Empfehlungen**. Region: München (Schwerpunkt Schwabing) bis in den Speckgürtel.
+- Die meisten Aufträge kommen über **Empfehlungen**. Region: München.
 - Die alte Seite ist technisch, optisch und rechtlich veraltet:
   - Joomla mit `/index.php/`-URLs, Galerie-Plugin, Banner-Slideshow mit 14 Bildern
   - Leistungen nur als Stichpunktliste, ohne Beschreibung und ohne Bilder
