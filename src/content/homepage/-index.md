@@ -57,7 +57,7 @@ services:
       image: "/images/projekte/stuck/deckenoval-tuerkis-stuckrahmen.jpg"
       image_alt: "Türkis gestaltetes Deckenoval mit Stuckrahmen und Kronleuchter"
       text: "Von der einzelnen Wand bis zur kompletten Wohnung – gern auch, während Sie im Urlaub sind."
-      detail: "Mit Partnerbetrieben für Trockenbau, Schreiner-, Sanitär- Heizungs- und Elektroarbeiten."
+      detail: "Mit Partnerbetrieben für Trockenbau, Schreiner-, Sanitär-, Heizungs- und Elektroarbeiten."
   highlight:
     eyebrow: "Zertifiziert"
     title: "Schimmelbekämpfung"
@@ -135,7 +135,7 @@ about:
       text: "Gründung des eigenen Betriebs in Schwabing"
     - year: "Heute"
       text: "Zweierteam mit Manuel und Sascha, Zertifikat für Schimmelbekämpfung"
-  partners: "Für Arbeiten über das Malerhandwerk hinaus arbeiten wir mit eingespielten Partnerbetrieben für Trockenbau und Schreinerarbeiten sowie Elektro, Sanität oder Heizungstechnik  zusammen – so bekommen Sie alles aus einer Hand."
+  partners: "Für Arbeiten über das Malerhandwerk hinaus arbeiten wir mit eingespielten Partnerbetrieben für Trockenbau und Schreinerarbeiten sowie Elektro, Sanitär- oder Heizungstechnik zusammen – so bekommen Sie alles aus einer Hand."
 
 process:
   eyebrow: "Ablauf"
