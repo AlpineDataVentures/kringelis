@@ -5,14 +5,15 @@ const {
   theme_switcher,
   // default_theme,
 }: { theme_switcher: boolean; default_theme: string } = config.settings;
-const { className }: { className?: string } = Astro.props;
+// several switches per page (header + mobile menu) need distinct ids
+const { className = "", id = "theme-switcher" }: { className?: string; id?: string } = Astro.props;
 ---
 
 {
   theme_switcher && (
     <div class={`theme-switcher ${className}`}>
-      <input id="theme-switcher" data-theme-switcher type="checkbox" />
-      <label for="theme-switcher">
+      <input id={id} data-theme-switcher type="checkbox" />
+      <label for={id}>
         <span class="sr-only">Dunkle Darstellung ein- oder ausschalten</span>
         <span>
           <svg

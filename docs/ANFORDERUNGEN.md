@@ -181,7 +181,7 @@ Mögliche spätere Erweiterung: **/referenzen** als eigene Galerieseite, wenn di
 - Typografie: eine gut lesbare Grotesk für Fließtext, optional eine charaktervolle Schrift für Überschriften (siehe „Schriften“ unten).
 - Fließtext mindestens 16–18 px. Die Zielgruppe ist über 30, Lesbarkeit geht vor Eleganz.
 - Mobile first. Anruf-Button auf dem Handy immer erreichbar (Sticky-Header oder schwebender Button).
-- Der Schalter für hell/dunkel sitzt im Footer, nicht im Header. Für die Zielgruppe ist er Nebensache, und so bleibt mobil im Header Platz für den Button „Anrufen“.
+- Der Schalter für hell/dunkel sitzt wieder im Header neben dem Anruf-Button (Entscheidung 06.12.2026; vorher im Footer). Auf dem Handy (unter 640 px) steht er stattdessen als letzte Zeile im aufgeklappten Menü („Darstellung dunkel“), damit Logo, „Anrufen“ und Menü-Button in eine Zeile passen.
 - **Dark Mode bleibt vorerst erhalten.** Ob er bleibt, entscheidet Manuel. Bis dahin beide Modi gestalten und testen (Kontraste, Logo-Variante für dunklen Hintergrund). Falls er wegfällt: `npm run remove-darkmode`.
 - Keine automatisch laufenden Slider oder Karussells im Hero. Ein starkes Bild reicht.
 

@@ -1,5 +1,6 @@
 ---
 import Logo from "@/components/Logo.astro";
+import ThemeSwitcher from "@/components/ThemeSwitcher.astro";
 import config from "@/config/config.json";
 import menu from "@/config/menu.json";
 
@@ -31,6 +32,9 @@ const { contact, settings } = config;
     />
 
     <div class="order-1 ml-auto flex items-center gap-3 lg:order-2 lg:ml-6">
+      <!-- on phones the switch lives in the menu, so logo, call button and
+           menu toggle fit in one row -->
+      <ThemeSwitcher className="max-sm:hidden" />
       <a
         href={`tel:${contact.phone_link}`}
         class="btn btn-primary btn-sm inline-flex items-center gap-2"
@@ -69,6 +73,12 @@ const { contact, settings } = config;
             </li>
           ))
         }
+        <li class="nav-item sm:hidden">
+          <div class="nav-link flex items-center justify-between">
+            <label for="theme-switcher-menu" class="cursor-pointer">Darstellung dunkel</label>
+            <ThemeSwitcher id="theme-switcher-menu" />
+          </div>
+        </li>
       </ul>
     </div>
   </nav>
